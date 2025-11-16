@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trick Circle Game - Generate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="generate-trick-screen" class="game-screen active">
+    <div class="header">
+        <a href="index.html" class="header-icon back-icon">🏠</a>
+    </div>
+
+    <!-- Container for generated trick -->
+    <div id="trick-container" style="margin-top: 40px; text-align: center;">
+        <h3 id="trick-label" style="color: rgb(43, 92, 26); display: none;">The trick is:</h3>
+        <p id="random-trick-text" style="font-weight: bold; margin-top: 10px;"></p>
+    </div>
+
+    <button class="generate-button" id="generate-trick-button">Generate Trick</button>
+</div>
+
+<script src="trick.js"></script>
+</body>
+</html>
